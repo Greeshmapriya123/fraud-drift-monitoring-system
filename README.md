@@ -3,6 +3,7 @@
 A production-grade ML monitoring dashboard for credit card fraud detection. Trains two classifiers, evaluates them against fraud-optimised metrics, detects feature distribution drift using statistical tests, and presents results in an interactive Streamlit dashboard.
 
 ---
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/3b03d4e2-023d-48a1-be51-b8498b27a315" />
 
 ## Business Problem
 
